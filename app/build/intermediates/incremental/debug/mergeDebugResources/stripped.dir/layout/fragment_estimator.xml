@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/cream">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="14dp">
+
+        <!-- Furniture Type -->
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Furniture Type" android:textColor="@color/text_mid"
+            android:textSize="11sp" android:textAllCaps="true" android:layout_marginBottom="4dp"/>
+
+        <Spinner android:id="@+id/spinner_furniture"
+            android:layout_width="match_parent" android:layout_height="48dp"
+            android:background="@color/white" android:layout_marginBottom="14dp"/>
+
+        <!-- Dimensions -->
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Dimensions (in feet)" android:textColor="@color/text_mid"
+            android:textSize="11sp" android:textAllCaps="true" android:layout_marginBottom="4dp"/>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:layout_marginBottom="14dp">
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:layout_marginEnd="4dp"
+                android:hint="Length">
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/et_length"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:inputType="numberDecimal" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:layout_marginHorizontal="4dp"
+                android:hint="Width">
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/et_width"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:inputType="numberDecimal" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:layout_marginStart="4dp"
+                android:hint="Height">
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/et_height"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:inputType="numberDecimal" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+        </LinearLayout>
+
+        <!-- Wood Type -->
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Wood Type" android:textColor="@color/text_mid"
+            android:textSize="11sp" android:textAllCaps="true" android:layout_marginBottom="4dp"/>
+
+        <Spinner android:id="@+id/spinner_wood"
+            android:layout_width="match_parent" android:layout_height="48dp"
+            android:background="@color/white" android:layout_marginBottom="16dp"/>
+
+        <!-- Calculate Button -->
+        <Button android:id="@+id/btn_calculate"
+            android:layout_width="match_parent" android:layout_height="48dp"
+            android:text="Calculate Material"
+            android:backgroundTint="@color/walnut_dark"
+            android:textColor="@color/gold" />
+
+        <!-- Results Section -->
+        <TextView android:id="@+id/tv_result_section"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Results (with 10% waste buffer)"
+            android:textColor="@color/text_mid" android:textSize="11sp"
+            android:textAllCaps="true" android:layout_marginTop="18dp"
+            android:layout_marginBottom="8dp" android:visibility="gone"/>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:layout_marginBottom="10dp">
+
+            <androidx.cardview.widget.CardView android:layout_width="0dp"
+                android:layout_height="wrap_content" android:layout_weight="1"
+                android:layout_marginEnd="4dp"
+                app:cardCornerRadius="8dp" app:cardBackgroundColor="#FDF0D8">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="vertical" android:gravity="center" android:padding="10dp">
+                    <TextView android:id="@+id/tv_area"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="--" android:textSize="18sp" android:textStyle="bold"
+                        android:textColor="@color/walnut_mid"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="sq.ft area" android:textSize="10sp" android:textColor="@color/text_mid"/>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <androidx.cardview.widget.CardView android:layout_width="0dp"
+                android:layout_height="wrap_content" android:layout_weight="1"
+                android:layout_marginHorizontal="4dp"
+                app:cardCornerRadius="8dp" app:cardBackgroundColor="#FDF0D8">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="vertical" android:gravity="center" android:padding="10dp">
+                    <TextView android:id="@+id/tv_boards"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="--" android:textSize="18sp" android:textStyle="bold"
+                        android:textColor="@color/walnut_mid"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="boards (8×4)" android:textSize="10sp" android:textColor="@color/text_mid"/>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <androidx.cardview.widget.CardView android:layout_width="0dp"
+                android:layout_height="wrap_content" android:layout_weight="1"
+                android:layout_marginStart="4dp"
+                app:cardCornerRadius="8dp" app:cardBackgroundColor="#FDF0D8">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="vertical" android:gravity="center" android:padding="10dp">
+                    <TextView android:id="@+id/tv_material_cost"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="--" android:textSize="16sp" android:textStyle="bold"
+                        android:textColor="@color/walnut_mid"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="material ₹" android:textSize="10sp" android:textColor="@color/text_mid"/>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+        </LinearLayout>
+
+        <Button android:id="@+id/btn_create_quote"
+            android:layout_width="match_parent" android:layout_height="48dp"
+            android:text="Create Price Quote →"
+            android:backgroundTint="@color/gold"
+            android:textColor="@color/walnut_dark"
+            android:visibility="gone"/>
+
+    </LinearLayout>
+</ScrollView>

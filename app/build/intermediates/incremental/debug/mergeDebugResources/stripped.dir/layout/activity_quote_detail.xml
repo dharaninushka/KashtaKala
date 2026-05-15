@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/cream">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="16dp">
+
+        <!-- Header card -->
+        <androidx.cardview.widget.CardView android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:layout_marginBottom="14dp"
+            xmlns:app="http://schemas.android.com/apk/res-auto"
+            app:cardCornerRadius="10dp" app:cardBackgroundColor="@color/walnut_dark">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:padding="14dp" android:gravity="center">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Price Quote" android:textColor="@color/cream_dark" android:textSize="12sp"/>
+                <TextView android:id="@+id/tv_total_display"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="₹0" android:textColor="@color/gold"
+                    android:textSize="36sp" android:textStyle="bold"/>
+                <TextView android:id="@+id/tv_furniture_info"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:textColor="@color/cream_dark" android:textSize="11sp" android:layout_marginTop="4dp"/>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- Material cost display -->
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Material Cost (auto)" android:textColor="@color/text_mid"
+            android:textSize="11sp" android:layout_marginBottom="4dp"/>
+        <TextView android:id="@+id/tv_material_cost_display"
+            android:layout_width="match_parent" android:layout_height="48dp"
+            android:background="@color/cream_dark" android:gravity="center_vertical"
+            android:paddingHorizontal="12dp" android:textColor="@color/walnut_mid"
+            android:textSize="16sp" android:textStyle="bold" android:layout_marginBottom="12dp"/>
+
+        <!-- Customer name -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:hint="Customer Name (optional)" android:layout_marginBottom="10dp">
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/et_customer_name"
+                android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Labour cost -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:hint="Labour Cost (₹)" android:layout_marginBottom="10dp">
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/et_labour_cost"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:inputType="numberDecimal"/>
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Profit -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:hint="Profit Margin (%)" android:layout_marginBottom="10dp">
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/et_profit_percent"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:inputType="numberDecimal"/>
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Notes -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:hint="Notes (optional)" android:layout_marginBottom="16dp">
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/et_notes"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:minLines="2"/>
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Save button -->
+        <Button android:id="@+id/btn_save_quote"
+            android:layout_width="match_parent" android:layout_height="52dp"
+            android:text="Save Quote"
+            android:backgroundTint="@color/gold"
+            android:textColor="@color/walnut_dark"
+            android:textStyle="bold"/>
+
+    </LinearLayout>
+</ScrollView>

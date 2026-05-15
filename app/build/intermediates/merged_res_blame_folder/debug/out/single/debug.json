@@ -1,0 +1,90 @@
+[
+    {
+        "merged": "com.kashtakala.app-merged_res-48:/layout_activity_main.xml.flat",
+        "source": "com.kashtakala.app-main-50:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.kashtakala.app-merged_res-48:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "com.kashtakala.app-main-50:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.kashtakala.app-merged_res-48:/layout_fragment_catalog.xml.flat",
+        "source": "com.kashtakala.app-main-50:/layout/fragment_catalog.xml"
+    },
+    {
+        "merged": "com.kashtakala.app-merged_res-48:/layout_fragment_estimator.xml.flat",
+        "source": "com.kashtakala.app-main-50:/layout/fragment_estimator.xml"
+    },
+    {
+        "merged": "com.kashtakala.app-merged_res-48:/mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "com.kashtakala.app-main-50:/mipmap-xxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.kashtakala.app-merged_res-48:/drawable_ic_launcher_background.png.flat",
+        "source": "com.kashtakala.app-main-50:/drawable/ic_launcher_background.png"
+    },
+    {
+        "merged": "com.kashtakala.app-merged_res-48:/layout_item_quote.xml.flat",
+        "source": "com.kashtakala.app-main-50:/layout/item_quote.xml"
+    },
+    {
+        "merged": "com.kashtakala.app-merged_res-48:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "com.kashtakala.app-main-50:/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.kashtakala.app-merged_res-48:/layout_activity_quote_detail.xml.flat",
+        "source": "com.kashtakala.app-main-50:/layout/activity_quote_detail.xml"
+    },
+    {
+        "merged": "com.kashtakala.app-merged_res-48:/layout_fragment_quotes.xml.flat",
+        "source": "com.kashtakala.app-main-50:/layout/fragment_quotes.xml"
+    },
+    {
+        "merged": "com.kashtakala.app-merged_res-48:/mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "com.kashtakala.app-main-50:/mipmap-hdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.kashtakala.app-merged_res-48:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "com.kashtakala.app-main-50:/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.kashtakala.app-merged_res-48:/layout_item_portfolio.xml.flat",
+        "source": "com.kashtakala.app-main-50:/layout/item_portfolio.xml"
+    },
+    {
+        "merged": "com.kashtakala.app-merged_res-48:/drawable_ic_heart_filled.xml.flat",
+        "source": "com.kashtakala.app-main-50:/drawable/ic_heart_filled.xml"
+    },
+    {
+        "merged": "com.kashtakala.app-merged_res-48:/mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "com.kashtakala.app-main-50:/mipmap-xhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.kashtakala.app-merged_res-48:/menu_bottom_nav_menu.xml.flat",
+        "source": "com.kashtakala.app-main-50:/menu/bottom_nav_menu.xml"
+    },
+    {
+        "merged": "com.kashtakala.app-merged_res-48:/layout_fragment_portfolio.xml.flat",
+        "source": "com.kashtakala.app-main-50:/layout/fragment_portfolio.xml"
+    },
+    {
+        "merged": "com.kashtakala.app-merged_res-48:/layout_activity_splash.xml.flat",
+        "source": "com.kashtakala.app-main-50:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "com.kashtakala.app-merged_res-48:/mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "com.kashtakala.app-main-50:/mipmap-xxxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.kashtakala.app-merged_res-48:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "com.kashtakala.app-main-50:/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.kashtakala.app-merged_res-48:/layout_item_design.xml.flat",
+        "source": "com.kashtakala.app-main-50:/layout/item_design.xml"
+    },
+    {
+        "merged": "com.kashtakala.app-merged_res-48:/drawable_ic_heart_outline.xml.flat",
+        "source": "com.kashtakala.app-main-50:/drawable/ic_heart_outline.xml"
+    }
+]

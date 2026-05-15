@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="walnut_dark">#3D2008</color>
+    <color name="walnut_mid">#6B3A1F</color>
+    <color name="gold">#C8860A</color>
+    <color name="gold_light">#F0C060</color>
+    <color name="cream">#FDF6EC</color>
+    <color name="cream_dark">#F0E6D3</color>
+    <color name="text_dark">#2C1A0E</color>
+    <color name="text_mid">#7A5C3A</color>
+    <color name="white">#FFFFFF</color>
+    <color name="card_border">#E8DDD0</color>
+    <color name="green_success">#2D6A4F</color>
+    <color name="red_error">#B71C1C</color>
+</resources>

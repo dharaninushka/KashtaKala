@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_catalog"
+        android:icon="@android:drawable/ic_menu_gallery"
+        android:title="@string/nav_catalog" />
+    <item
+        android:id="@+id/nav_estimator"
+        android:icon="@android:drawable/ic_menu_edit"
+        android:title="@string/nav_estimator" />
+    <item
+        android:id="@+id/nav_quotes"
+        android:icon="@android:drawable/ic_menu_save"
+        android:title="@string/nav_quotes" />
+    <item
+        android:id="@+id/nav_portfolio"
+        android:icon="@android:drawable/ic_menu_camera"
+        android:title="@string/nav_portfolio" />
+</menu>
